@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Image Editor</title>
+  <link rel="stylesheet" href="css/edit.css" />
+</head>
+<body>
+  <div class="wrapper">
+    <header>
+      <h1>Welcome to image editor.</h1>
+      <button id="profileBtn" aria-label="Profile">👤</button>
+    </header>
+
+    <main>
+      <div>
+        <input type="file" id="input" accept="image/*" />
+        <label for="input" id="inputFile">Upload an Image</label>
+        <button id="orgBtn">Original</button>
+      </div>
+      
+      <div class="editingTools">
+        <div class="toolContainer">
+          <div class="values">
+            <p>Brightness</p>
+            <p id="bright">100</p>
+          </div>
+          <input type="range" name="Brightness" id="brightness" min="0" max="200" value="100" />
+          <div class="values">
+            <p>Contrast</p>
+            <p id="cont">100</p>
+          </div>
+          <input type="range" name="Contrast" id="contrast" min="0" max="200" value="100" />
+          <div class="values">
+            <p>Saturation</p>
+            <p id="satur">100</p>
+          </div>
+          <input type="range" name="Saturation" id="saturate" min="0" max="200" value="100" />
+          <div class="values">
+            <p>Gray Scale</p>
+            <p id="grey">0</p>
+          </div>
+          <input type="range" name="GrayScale" id="grayscale" min="0" max="100" value="0" />
+          <div class="values">
+            <p>Hue</p>
+            <p id="colr">0</p>
+          </div>
+          <input type="range" name="Hue" id="hue" min="0" max="360" value="0" />
+          <div class="values">
+            <p>Blur</p>
+            <p id="blurVal">0</p>
+          </div>
+          <input type="range" name="Blur" id="blur" min="0" max="10" value="0" />
+        </div>
+        <br>
+        <button type="reset">Reset</button>
+        <button id="crpBtn">Crop</button>
+        <button id="dlBtn">Download</button>
+      </div>
+    </main>
+    <dialog id="profile">
+      <h2>Profile</h2><p id="who"></p>
+      <form id="pwForm">
+        <input type="password" name="password" placeholder="Current password" minlength="5" maxlength="15" autocomplete="current-password" required>
+        <input type="password" name="newPassword" placeholder="New password" minlength="5" maxlength="15" autocomplete="new-password" required>
+        <button>Change password</button>
+      </form>
+      <button id="logoutBtn">Log out</button> <button id="closeBtn">Close</button>
+    </dialog>
+    <script src="js/config.js"></script><script src="js/edit.js"></script><script src="js/tools.js"></script>
+  </div>
+</body>
+</html>

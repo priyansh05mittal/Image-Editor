@@ -1,0 +1,144 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+  
+  div {
+    display: inline-block;
+  }
+  
+  .wrapper {
+    display: grid;
+    height: 100vh;
+    grid-template-rows: 70px 1fr 70px;
+  }
+  
+  body {
+    background: linear-gradient(135deg, rgb(97, 216, 255), rgb(187, 255, 148));
+  }
+  
+  main {
+    align-content: center;
+    place-items: center;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  
+  header {
+    background-color: rgba(255, 255, 255, 0.300);
+    text-align: center;
+    align-content: center;
+  }
+  
+  footer {
+    background-color: rgba(255, 255, 255, 0.200);
+    text-align: center;
+    align-content: center;
+  }
+  
+  input[type="file"] {
+    display: none;
+  }
+  
+  #inputFile {
+    width: 23em;
+    height: 18em;
+    text-align: center;
+    align-content: center;
+    display: block;
+    font-size: 20px;
+    background-color: #00000018;
+    border: 2px dashed #46464634;
+    border-radius: 10px;
+    color: #007bff;
+    font-weight: bold;
+    cursor: pointer;
+    overflow: hidden;
+  }
+  
+  #canvasImage {
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+  }
+  
+  .editingTools {
+    height: 20em;
+    width: 20em;
+    text-align: center;
+    align-content: center;
+    border: 1px solid green;
+  }
+  
+  .toolContainer {
+    width: 80%;
+  }
+  
+  input[type="range"] {
+    -webkit-appearance: none;
+    position: relative;
+    bottom: 5px;
+    width: 100%;
+    height: 1px;
+    border-radius: 5px;
+    background-color: rgba(128, 128, 128, 0.447);
+    cursor: pointer;
+  }
+  
+  /* Thumb styling for Webkit browsers */
+  input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 13px;
+    height: 13px;
+    background: #fff;
+    border: 2px solid #ff758c;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  input[type="range"]::-webkit-slider-thumb:hover {
+    background: #ff758c;
+  }
+  
+  /* Thumb styling for Firefox */
+  input[type="range"]::-moz-range-thumb {
+    width: 18px;
+    height: 18px;
+    background: #fff;
+    border: 2px solid #ff758c;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  input[type="range"]::-moz-range-thumb:hover {
+    background: #ff758c;
+  }
+  
+  h4 {
+    display: inline-block;
+  }
+  
+  .values {
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  #orgBtn{
+    position: relative;
+    bottom: 22rem;
+    left: 25rem;
+    opacity: 0.5;
+  }  
+/* crop, download and profile */
+.editingTools { height: auto; min-height: 20em; padding: 10px 0; }
+header { position: relative; }
+#profileBtn { position: absolute; right: 20px; top: 15px; width: 40px; height: 40px; border-radius: 50%; border: 2px solid #ff758c; background: #fff; cursor: pointer; }
+dialog { margin: auto; width: min(340px, 90%); padding: 20px; border: 2px solid #ff758c; border-radius: 15px; text-align: center; }
+dialog::backdrop { background: #0006; }
+#pwForm { display: grid; gap: 10px; margin: 15px 0; }
+#pwForm input, dialog button { padding: 8px; }
+#cropBox { position: absolute; border: 2px dashed #fff; outline: 1px solid #000; pointer-events: none; }
+#cropBox[hidden] { display: none; }
